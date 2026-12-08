@@ -1,4 +1,4 @@
-# 03. Data Cleaning Report
+# Data Cleaning Report
 
 ## 1. Introduction
 
